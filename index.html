@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🌤 Weather Forecast</h1>
+            <p>Discover the weather anywhere in the world</p>
+        </header>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+                autocomplete="off"
+                maxlength="80"
+            >
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="status" role="status" aria-live="polite"></p>
+
+        <section id="weatherResult" hidden>
+
+            <div class="current-weather">
+
+                <h2 id="cityName">City Name</h2>
+                <p id="currentDate"></p>
+
+                <div class="weather-icon" id="weatherIcon">☀️</div>
+
+                <h1 id="temperature">--°C</h1>
+                <h3 id="condition">Weather condition</h3>
+
+                <div class="weather-details">
+
+                    <div class="detail-card">
+                        <span>💧</span>
+                        <p>Humidity</p>
+                        <h3 id="humidity">--%</h3>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>💨</span>
+                        <p>Wind Speed</p>
+                        <h3 id="wind">-- km/h</h3>
+                    </div>
+
+                </div>
+            </div>
+
+            <h2 class="forecast-heading">5-Day Forecast</h2>
+
+            <div id="forecastContainer" class="forecast-container">
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Powered by Open-Meteo API</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
